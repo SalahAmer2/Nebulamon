@@ -1,0 +1,455 @@
+fileFormatVersion: 2
+guid: eb01de3314419bd40aec6e590a479dcb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1756075088264647523
+    second: red dragon spritesheet without bg flipped horizontal_0
+  - first:
+      213: 327333337025645767
+    second: red dragon spritesheet without bg flipped horizontal_1
+  - first:
+      213: -1980622774575317567
+    second: red dragon spritesheet without bg flipped horizontal_2
+  - first:
+      213: -8508338401030327619
+    second: red dragon spritesheet without bg flipped horizontal_3
+  - first:
+      213: 186604434855721343
+    second: red dragon spritesheet without bg flipped horizontal_4
+  - first:
+      213: 1278673360532244069
+    second: red dragon spritesheet without bg flipped horizontal_5
+  - first:
+      213: -4564256176566644059
+    second: red dragon spritesheet without bg flipped horizontal_6
+  - first:
+      213: -4870779225572488834
+    second: red dragon spritesheet without bg flipped horizontal_7
+  - first:
+      213: 5659566845939119594
+    second: red dragon spritesheet without bg flipped horizontal_8
+  - first:
+      213: -7984440883334251630
+    second: red dragon spritesheet without bg flipped horizontal_9
+  - first:
+      213: 3312158157003029280
+    second: red dragon spritesheet without bg flipped horizontal_10
+  - first:
+      213: -3828932301499363659
+    second: red dragon spritesheet without bg flipped horizontal_11
+  - first:
+      213: -6181297688111595332
+    second: red dragon spritesheet without bg flipped horizontal_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: red dragon spritesheet without bg flipped horizontal_0
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 694
+        width: 434
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ca215e20b21a7e0800000000000000
+      internalID: -1756075088264647523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red dragon spritesheet without bg flipped horizontal_1
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 734
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc8e8c8febea8400800000000000000
+      internalID: 327333337025645767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red dragon spritesheet without bg flipped horizontal_2
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 728
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cdb36f841a6384e0800000000000000
+      internalID: -1980622774575317567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red dragon spritesheet without bg flipped horizontal_3
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 691
+        width: 434
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db2b5c9ad4f4ce980800000000000000
+      internalID: -8508338401030327619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red dragon spritesheet without bg flipped horizontal_4
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 682
+        width: 434
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79761daeb3f69200800000000000000
+      internalID: 186604434855721343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red dragon spritesheet without bg flipped horizontal_5
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 374
+        width: 434
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 566874e85a2ceb110800000000000000
+      internalID: 1278673360532244069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red dragon spritesheet without bg flipped horizontal_6
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 370
+        width: 434
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2dcdb903188a0c0800000000000000
+      internalID: -4564256176566644059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red dragon spritesheet without bg flipped horizontal_7
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 375
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e794660d914876cb0800000000000000
+      internalID: -4870779225572488834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red dragon spritesheet without bg flipped horizontal_8
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 367
+        width: 434
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae577ca8f02da8e40800000000000000
+      internalID: 5659566845939119594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red dragon spritesheet without bg flipped horizontal_9
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 51
+        width: 434
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29b71cae151913190800000000000000
+      internalID: -7984440883334251630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red dragon spritesheet without bg flipped horizontal_10
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 63
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02bf3149b4627fd20800000000000000
+      internalID: 3312158157003029280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red dragon spritesheet without bg flipped horizontal_11
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 48
+        width: 434
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be8c1cbb56ecdac0800000000000000
+      internalID: -3828932301499363659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red dragon spritesheet without bg flipped horizontal_12
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 47
+        width: 433
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb04a29a08e973aa0800000000000000
+      internalID: -6181297688111595332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b687d9de45e8fdf4487348fd46ff57e2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      red dragon spritesheet without bg flipped horizontal_0: -1756075088264647523
+      red dragon spritesheet without bg flipped horizontal_1: 327333337025645767
+      red dragon spritesheet without bg flipped horizontal_10: 3312158157003029280
+      red dragon spritesheet without bg flipped horizontal_11: -3828932301499363659
+      red dragon spritesheet without bg flipped horizontal_12: -6181297688111595332
+      red dragon spritesheet without bg flipped horizontal_2: -1980622774575317567
+      red dragon spritesheet without bg flipped horizontal_3: -8508338401030327619
+      red dragon spritesheet without bg flipped horizontal_4: 186604434855721343
+      red dragon spritesheet without bg flipped horizontal_5: 1278673360532244069
+      red dragon spritesheet without bg flipped horizontal_6: -4564256176566644059
+      red dragon spritesheet without bg flipped horizontal_7: -4870779225572488834
+      red dragon spritesheet without bg flipped horizontal_8: 5659566845939119594
+      red dragon spritesheet without bg flipped horizontal_9: -7984440883334251630
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

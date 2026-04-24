@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee2f46ddd1099ef42b7cd186ea38c474, type: 3}
+  m_Name: StarterVerdant
+  m_EditorClassIdentifier: Assembly-CSharp::Nebulamon.Data.MonsterDefinition
+  monsterName: Starter Verdant
+  maxHealth: 95
+  maxEnergy: 100
+  energyRegenPerSecond: 23
+  moveSpeed: 5.1
+  basicAttack:
+    damage: 11
+    range: 1.35
+    windup: 0.05
+    cooldown: 0.45
+    energyCost: 50
+  fireballAttack:
+    damage: 23
+    range: 7.8
+    projectileSpeed: 10.7
+    windup: 0.1
+    cooldown: 0
+    energyCost: 60
+    projectileSprite: {fileID: -9097332198749359861, guid: e2ec994a30c5c3d41afd6dfc2479fee6, type: 3}
+    projectileAnimatorController: {fileID: 9100000, guid: 315751485f2d83849abcca7855921006, type: 2}
+    tintProjectileSprite: 0
+    projectileRadius: 0.18
+    projectileScale: 0.42
+    projectileColor: {r: 0.38, g: 1, b: 0.55, a: 1}
+    impactKnockbackDistance: 0.3
+    impactKnockbackDuration: 0.26
+  abilities: []
+  overworldSprite: {fileID: -297071182014857542, guid: c905961ac7c30b648ae42ce745026b77, type: 3}
+  portraitSprite: {fileID: -5161990576903547158, guid: ba0520a7351048f409dcb830cb2ef0ef, type: 3}

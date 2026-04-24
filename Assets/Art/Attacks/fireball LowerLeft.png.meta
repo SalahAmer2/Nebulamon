@@ -1,0 +1,871 @@
+fileFormatVersion: 2
+guid: dc629e150d9c5704e8f3c27ba52feeeb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8717387337541532341
+    second: fireball LowerLeft_0
+  - first:
+      213: -8355892811022045916
+    second: fireball LowerLeft_1
+  - first:
+      213: -5172725153770551566
+    second: fireball LowerLeft_2
+  - first:
+      213: 7247694102309125196
+    second: fireball LowerLeft_3
+  - first:
+      213: 89444821202028382
+    second: fireball LowerLeft_4
+  - first:
+      213: 8406376174505286285
+    second: fireball LowerLeft_5
+  - first:
+      213: -408948619176390241
+    second: fireball LowerLeft_6
+  - first:
+      213: -9216820099649481906
+    second: fireball LowerLeft_7
+  - first:
+      213: -6370560879568494665
+    second: fireball LowerLeft_8
+  - first:
+      213: 8377213719669439595
+    second: fireball LowerLeft_9
+  - first:
+      213: 2155384444495029939
+    second: fireball LowerLeft_10
+  - first:
+      213: 6461985338005223841
+    second: fireball LowerLeft_11
+  - first:
+      213: 3259981574417314527
+    second: fireball LowerLeft_12
+  - first:
+      213: -7620253238106387017
+    second: fireball LowerLeft_13
+  - first:
+      213: 1528208575636409918
+    second: fireball LowerLeft_14
+  - first:
+      213: 6622335766550528470
+    second: fireball LowerLeft_15
+  - first:
+      213: -1081397458011345106
+    second: fireball LowerLeft_16
+  - first:
+      213: 3144100242157112945
+    second: fireball LowerLeft_17
+  - first:
+      213: -2119919698618479868
+    second: fireball LowerLeft_18
+  - first:
+      213: 6584274216242675493
+    second: fireball LowerLeft_19
+  - first:
+      213: -8798308117427098764
+    second: fireball LowerLeft_20
+  - first:
+      213: 8735441312908377533
+    second: fireball LowerLeft_21
+  - first:
+      213: 7867839979500374089
+    second: fireball LowerLeft_22
+  - first:
+      213: -1668251210655720060
+    second: fireball LowerLeft_23
+  - first:
+      213: 3612998711611910948
+    second: fireball LowerLeft_24
+  - first:
+      213: -4425966257487137625
+    second: fireball LowerLeft_25
+  - first:
+      213: 3057736595799489096
+    second: fireball LowerLeft_26
+  - first:
+      213: 3015360397820724736
+    second: fireball LowerLeft_27
+  - first:
+      213: -258923820771948769
+    second: fireball LowerLeft_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fireball LowerLeft_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 15
+        width: 1773
+        height: 1731
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bab6a7c8916af870800000000000000
+      internalID: 8717387337541532341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball LowerLeft_1
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 1469
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42d6ac182c7e90c80800000000000000
+      internalID: -8355892811022045916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball LowerLeft_2
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 1452
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f647c001e9c638b0800000000000000
+      internalID: -5172725153770551566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball LowerLeft_3
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 1413
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c34d8d26bf49460800000000000000
+      internalID: 7247694102309125196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball LowerLeft_4
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 1335
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e57ceba4795cd3100800000000000000
+      internalID: 89444821202028382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball LowerLeft_5
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 1041
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ad1b1879279a470800000000000000
+      internalID: 8406376174505286285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball LowerLeft_6
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 902
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f91da96c56f135af0800000000000000
+      internalID: -408948619176390241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball LowerLeft_7
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 738
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4356b1c3f6471080800000000000000
+      internalID: -9216820099649481906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball LowerLeft_8
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 702
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bfd159f1a83797a0800000000000000
+      internalID: -6370560879568494665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball LowerLeft_9
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 636
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6cfc606e77d14470800000000000000
+      internalID: 8377213719669439595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball LowerLeft_10
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 638
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b667888bb679ed10800000000000000
+      internalID: 2155384444495029939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball LowerLeft_11
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 624
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a975978d659da950800000000000000
+      internalID: 6461985338005223841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball LowerLeft_12
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 611
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2767548f7cd3d20800000000000000
+      internalID: 3259981574417314527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball LowerLeft_13
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 574
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd0624cd0c6f3690800000000000000
+      internalID: -7620253238106387017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball LowerLeft_14
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 537
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3e838d4a99453510800000000000000
+      internalID: 1528208575636409918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball LowerLeft_15
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 523
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d1cb940b4347eb50800000000000000
+      internalID: 6622335766550528470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball LowerLeft_16
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 500
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f293ecdba1ef0f0800000000000000
+      internalID: -1081397458011345106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball LowerLeft_17
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 488
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e8ef7138612ab20800000000000000
+      internalID: 3144100242157112945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball LowerLeft_18
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 484
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40b0e7314488492e0800000000000000
+      internalID: -2119919698618479868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball LowerLeft_19
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 444
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52f78e2c38a006b50800000000000000
+      internalID: 6584274216242675493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball LowerLeft_20
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 438
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47b6254f16126e580800000000000000
+      internalID: -8798308117427098764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball LowerLeft_21
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 427
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbdfc2c77958a3970800000000000000
+      internalID: 8735441312908377533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball LowerLeft_22
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 393
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9488cb796ce203d60800000000000000
+      internalID: 7867839979500374089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball LowerLeft_23
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 342
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d10c8dc5e29d8e0800000000000000
+      internalID: -1668251210655720060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball LowerLeft_24
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 314
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b629b8f23f32230800000000000000
+      internalID: 3612998711611910948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball LowerLeft_25
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 294
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a43d9a732fc392c0800000000000000
+      internalID: -4425966257487137625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball LowerLeft_26
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 271
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a3759bb334f6a20800000000000000
+      internalID: 3057736595799489096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball LowerLeft_27
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 237
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00682e54e46b8d920800000000000000
+      internalID: 3015360397820724736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireball LowerLeft_28
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 203
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f174007282e186cf0800000000000000
+      internalID: -258923820771948769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fireball LowerLeft_0: 8717387337541532341
+      fireball LowerLeft_1: -8355892811022045916
+      fireball LowerLeft_10: 2155384444495029939
+      fireball LowerLeft_11: 6461985338005223841
+      fireball LowerLeft_12: 3259981574417314527
+      fireball LowerLeft_13: -7620253238106387017
+      fireball LowerLeft_14: 1528208575636409918
+      fireball LowerLeft_15: 6622335766550528470
+      fireball LowerLeft_16: -1081397458011345106
+      fireball LowerLeft_17: 3144100242157112945
+      fireball LowerLeft_18: -2119919698618479868
+      fireball LowerLeft_19: 6584274216242675493
+      fireball LowerLeft_2: -5172725153770551566
+      fireball LowerLeft_20: -8798308117427098764
+      fireball LowerLeft_21: 8735441312908377533
+      fireball LowerLeft_22: 7867839979500374089
+      fireball LowerLeft_23: -1668251210655720060
+      fireball LowerLeft_24: 3612998711611910948
+      fireball LowerLeft_25: -4425966257487137625
+      fireball LowerLeft_26: 3057736595799489096
+      fireball LowerLeft_27: 3015360397820724736
+      fireball LowerLeft_28: -258923820771948769
+      fireball LowerLeft_3: 7247694102309125196
+      fireball LowerLeft_4: 89444821202028382
+      fireball LowerLeft_5: 8406376174505286285
+      fireball LowerLeft_6: -408948619176390241
+      fireball LowerLeft_7: -9216820099649481906
+      fireball LowerLeft_8: -6370560879568494665
+      fireball LowerLeft_9: 8377213719669439595
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
